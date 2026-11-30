@@ -75,4 +75,6 @@ Read [STATUS.md](STATUS.md) for where things stand, [MAP.md](MAP.md) for where t
 
 ## License
 
-None. It's public so I can build it from any machine, not so you can reuse it. The code, writing and designs are mine.
+None. It's public so I can build it from any machine, not so you can reuse it. My code, writing and designs stay mine.
+
+Borrowed bits keep their own licenses: the canvas effects in `src/app/components/canvasui/` come from [Canvas UI](https://github.com/DavidHDev/canvas-ui) (MIT + Commons Clause), Geist Mono is under the OFL, and `/fmhy` is a snapshot of [fmhy/edit](https://github.com/fmhy/edit).
