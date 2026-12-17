@@ -2,6 +2,10 @@
 
 Read **`MAP.md`** first for the file index. This file explains *how* to make changes once you know where to make them. For visual taste (what the site should feel like, what it never does), read **`DESIGN.md`** before any UI work.
 
+## Notes stay local
+
+This repository is public, and players, users and contributors don't need working notes. Keep new research, audits, agent briefs, prompts and handoffs in `.local/`, which Git ignores. Track only what someone needs to use, build or contribute to the project, plus the current status and accepted decisions. Never publish Discord message links, or say what a community member said.
+
 ## Stack quick-facts
 
 - Next.js 15 app router, React 19, TypeScript, Tailwind v4 (PostCSS).
